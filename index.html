@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduPage</title>
+  </head>
+  <body>
+    <style>
+      .body {
+        margin: 0;
+        padding: 0;
+      }
+      .top {
+        display: flex;
+        flex-direction: row;
+        background-color: #2c71a3;
+        gap: 1150px;
+      }
+      .nachalo button {
+        border: none;
+        background-color: #2c71a3;
+      }
+      .left {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        border-right: 1px solid gray;
+        text-align: start;
+      }
+      .button {
+        display: flex;
+        flex-direction: row;
+        border-right: 1px solid gray;
+        width: 200px;
+      }
+      .button button {
+        border: none;
+        background-color: white;
+        cursor: pointer;
+        opacity: 1;
+      }
+      .button:hover button {
+        opacity: 0.5;
+      }
+      .top2 {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        margin-top: -350px;
+        margin-left: 200px;
+      }
+      .shette {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+      }
+      .top2 button {
+        border: none;
+        background-color: white;
+        cursor: pointer;
+        opacity: 1;
+      }
+      .but button {
+        border: none;
+        background-color: white;
+        cursor: pointer;
+        height: 30px;
+      }
+      .but:hover button {
+        background-color: #c2e4fc;
+        font-weight: bold;
+      }
+      .shette {
+        display: flex;
+        margin-left: 1000px;
+      }
+      .group {
+        margin-left: 800px;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: -5px;
+      }
+      .time {
+        display: flex;
+        flex-direction: row;
+        gap: 55px;
+        margin-left: 270px;
+        margin-top: -0px;
+      }
+      .time2 {
+        display: flex;
+        flex-direction: column;
+      }
+      .days {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+        margin-left: 220px;
+        margin-top: 20px;
+      }
+      .day {
+        display: flex;
+        flex-direction: column;
+      }
+      .container {
+        display: grid;
+        place-content: center;
+        grid-template-columns: repeat(12, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        background-color: azure;
+        width: 70%;
+        height: 400px;
+        gap: 5px;
+        margin-top: -290px;
+        margin-left: 260px;
+      }
+      .box1 {
+        grid-column: 1/3;
+        grid-row: 1/2;
+        background-color: violet;
+      }
+      .box2 {
+        grid-column: 3/6;
+        grid-row: 1/3;
+        background-color: palevioletred;
+      }
+      .box3 {
+        grid-column: 6/9;
+        grid-row: 1/2;
+        background-color: bisque;
+      }
+      .box4 {
+        grid-column: 9/10;
+        grid-row: 1/6;
+        background-color: white;
+      }
+      .box5 {
+        grid-column: 10/12;
+        grid-row: 1/2;
+        background-color: #c2e4fc;
+      }
+      .box6 {
+        grid-column: 1/3;
+        grid-row: 2/4;
+        background-color: bisque;
+      }
+      .box7 {
+        grid-column: 3/6;
+        grid-row: 3/4;
+        background-color: violet;
+      }
+      .box8 {
+        grid-column: 6/9;
+        grid-row: 2/4;
+        background-color: #c2e4fc;
+      }
+      .box9 {
+        grid-column: 9/10;
+        grid-row: 1/6;
+        background-color: white;
+      }
+      .box10 {
+        grid-column: 10/13;
+        grid-row: 2/6;
+        background-color: #c2e4fc;
+      }
+      .box11 {
+        grid-column: 1/3;
+        grid-row: 4/6;
+        background-color: violet;
+      }
+      .box12 {
+        grid-column: 3/7;
+        grid-row: 4/5;
+        background-color: #c2e4fc;
+      }
+      .box13 {
+        grid-column: 7/9;
+        grid-row: 4/5;
+        background-color: cornflowerblue;
+      }
+      .box14 {
+        grid-column: 3/6;
+        grid-row: 5/6;
+        background-color: gray;
+      }
+      .box15 {
+        grid-column: 6/9;
+        grid-row: 5/6;
+        background-color: #c2e4fc;
+      }
+      .nachalo span {
+        color: white;
+        margin-top: -80px;
+      }
+    </style>
+    <div class="top">
+      <div class="nachalo">
+        <button><img src="ush.png" width="30px" height="30px" /></button>
+        <span>Начало</span>
+      </div>
+      <div class="nachalo2">
+        <img src="messages.png" width="60px" height="35px" />
+        <img src="messages2.png" width="60px" height="35px" />
+        <img src="white.png" width="35px" height="30px" />
+        <span style="color: white">Помощь</span>
+        <img src="me.png" width="170px" height="40px" />
+      </div>
+    </div>
+    <div class="left">
+      <div class="button">
+        <img src="first.jpeg" width="30px" height="30px" /><button>
+          Введение
+        </button>
+      </div>
+      <div class="button">
+        <img src="second.png" width="30px" height="30px" /><button>
+          Уведомления
+        </button>
+      </div>
+      <div class="button">
+        <img src="third.png" width="30px" height="30px" /><button>
+          Веб-страница
+        </button>
+      </div>
+      <div class="button">
+        <img src="fourth.png" width="30px" height="30px" /><button>
+          Классный журнал
+        </button>
+      </div>
+      <div class="button">
+        <img src="fifth.png" width="30px" height="30px" /><button>
+          Оценки
+        </button>
+      </div>
+      <div class="button">
+        <img src="sixth.png" width="30px" height="30px" /><button>
+          Учебный план
+        </button>
+      </div>
+      <div class="button">
+        <img src="seventh.png" width="30px" height="30px" /><button>
+          Результаты
+        </button>
+      </div>
+      <div class="button">
+        <img src="eight.png" width="30px" height="30px" /><button>
+          Обучение
+        </button>
+      </div>
+      <div class="button">
+        <img src="last.png" width="30px" height="30px" /><button>Связь</button>
+      </div>
+    </div>
+    <div class="top2">
+      <div class="but"><button>МОЕ РАСПИСАНИЕ</button></div>
+      <div class="but"><button>КЛАССЫ</button></div>
+      <div class="shette">
+        <div class="but">
+          <button><img src="bir.png" width="30px" height="30px" /></button>
+        </div>
+        <div class="but"><button>СЕГОДНЯ</button></div>
+        <div class="but">
+          <button><img src="eki.png" width="30px" height="30px" /></button>
+        </div>
+        <div class="but">
+          <button><img src="uw.png" width="30px" height="30px" /></button>
+        </div>
+      </div>
+    </div>
+    <h1 class="group">2F-1-ӘЖ</h1>
+    <div class="time">
+      <div class="time2">
+        <span>1 <br />8:30-9:15</span>
+      </div>
+      <div class="time2">
+        <span
+          >2<br />
+          9:20-10:05</span
+        >
+      </div>
+      <div class="time2">
+        <span>3 <br />10:15-11:00</span>
+      </div>
+      <div class="time2">
+        <span>4 <br />11:05-11:50</span>
+      </div>
+      <div class="time2">
+        <span
+          >5<br />
+          11:55-12:40</span
+        >
+      </div>
+      <div class="time2">
+        <span>5 <br />12:45-13:30</span>
+      </div>
+      <div class="time2">
+        <span>6 <br />13:35-14:20</span>
+      </div>
+      <div class="time2">
+        <span
+          >7<br />
+          14:25-15:10</span
+        >
+      </div>
+      <div class="time2">
+        <span>8 <br />15:20-16:05</span>
+      </div>
+      <div class="time2">
+        <span>9 <br />16:10-16:55</span>
+      </div>
+      <div class="time2">
+        <span>10 <br />17:00-17:45</span>
+      </div>
+    </div>
+    <div class="days">
+      <div class="day">
+        <span>Пн<br />1509</span>
+      </div>
+      <div class="day">
+        <span>Вт<br />1609</span>
+      </div>
+      <div class="day">
+        <span>Ср<br />1709</span>
+      </div>
+      <div class="day">
+        <span>Чт<br />1809</span>
+      </div>
+      <div class="day">
+        <span>Пт<br />1909</span>
+      </div>
+    </div>
+    <div class="container">
+      <div class="box1">
+        <h3 style="margin-left: 5px; margin-top: 30px">КМ2 OH 2.1-2.3 Math</h3>
+        <p style="margin-top: 10px">Нұртілеу Шабден</p>
+      </div>
+      <div class="box2">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          ЖММ1.Дене қасиеттерін<br />
+          дамыту және жетілдіру
+        </h3>
+        <p style="margin-top: 40px">Тилентаев Канат</p>
+      </div>
+      <div class="box3">
+        <h3 style="margin-left: 5px; margin-top: 30px">КМ1. OH1.1-1.3. Kaт</h3>
+        <p style="margin-top: 40px">Саулебекова Данагуль</p>
+      </div>
+      <div class="box4"></div>
+      <div class="box5">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ3.OH 3.1-3.3 Web-бағдарламау
+        </h3>
+        <p style="margin-top: 40px">Тәжібаева Жансая</p>
+      </div>
+      <div class="box6">
+        <h3 style="margin-left: 5px; margin-top: 30px">КМ1. OH1.1-1.3. Kaт</h3>
+        <p style="margin-top: 40px">Саулебекова Данагуль</p>
+      </div>
+      <div class="box7">
+        <h3 style="margin-left: 5px; margin-top: 30px">КМ2 OH 2.1-2.3 Math</h3>
+        <p style="margin-top: 20px">Нұртілеу Шабден</p>
+      </div>
+      <div class="box8">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ3.OH 3.1-3.3 Web-бағдарламау
+        </h3>
+        <p style="margin-top: 40px">Тәжібаева Жансая</p>
+      </div>
+      <div class="box9"></div>
+      <div class="box10">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ3.OH 3.1-3.3 Web-бағдарламау
+        </h3>
+        <p style="margin-top: 300px">Тәжібаева Жансая</p>
+      </div>
+      <div class="box11">
+        <h3 style="margin-left: 5px; margin-top: 30px">КМ2 OH 2.1-2.3 Math</h3>
+        <p style="margin-top: 100px">Нұртілеу Шабден</p>
+      </div>
+      <div class="box12">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ3.OH 3.1-3.3 Web-бағдарламау
+        </h3>
+        <p style="margin-top: 40px">Тәжібаева Жансая</p>
+      </div>
+      <div class="box13">
+        <h3 style="margin-left: 5px; margin-top: 30px">Тс</h3>
+        <p style="margin-top: 40px">Құттықожа Мунира</p>
+      </div>
+      <div class="box14">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ1.OH 1.4. Іскерлік мақсатта екінші шетел тілін қолдану
+        </h3>
+        <p style="margin-top: 40px">Эмре Аккая</p>
+      </div>
+      <div class="box15">
+        <h3 style="margin-left: 5px; margin-top: 30px">
+          КМ3.OH 3.1-3.3 Web-бағдарламау
+        </h3>
+        <p style="margin-top: 30px">Тәжібаева Жансая</p>
+      </div>
+    </div>
+  </body>
+</html>
